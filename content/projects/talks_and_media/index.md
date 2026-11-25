@@ -1,6 +1,6 @@
 ---
 title: Talks & Media Coverage
-summary: Talks, lectures, media coverage, and event organization.
+summary: Talks, lectures, media coverage, judging, and event organization.
 tags:
 date: "2021-06-16T00:00:00Z"
 weight: 20
@@ -54,7 +54,6 @@ weight: 20
 - **日本経済新聞社における自然言語処理の取り組み**, NLP若手の会懇親会 (YANS懇) 2022, Mar 11th, 2022. {{< pub-link "slide" "https://speakerdeck.com/upura/yans2022-nikkei-nlp" >}} {{< pub-link "website" "https://yans.anlp.jp/entry/yanskon2022" >}}
 - **Pythonによるアクセスログ解析入門**, PyCon JP 2021, Oct 16th, 2021. {{< pub-link "slide" "https://upura.hatenablog.com/entry/2021/10/17/090000" >}} {{< pub-link "website" "https://2021.pycon.jp/" >}}
 - **Kaggleの魅力と取り組み方**, Kaggle Masterが語る【9/29ワークショップ】初心者のためのKaggle入門, Sep 29th, 2021. {{< pub-link "slide" "https://speakerdeck.com/upura/attractiveness-and-approach-of-kaggle" >}} {{< pub-link "website" "https://widshiroshima.connpass.com/event/223319/" >}}
-- **審査員**, ARCS IDEATHON (Sports Analyst Meetup #11), Aug 7th, 2021. {{< pub-link "website" "https://spoana.connpass.com/event/218035/" >}}
 - **高校生のためのオープンキャンパス 2021年度『東大卒業生に聞いてみようー18歳のハローワーク』**, July 11th, 2021. {{< pub-link "slide" "https://www.u-tokyo.ac.jp/ja/alumni/support-programs/high.html" >}}
 - **東海高校OBが語る！マスコミにおけるデータサイエンティストの仕事**, 第39回サタデープログラム, June 26th, 2021. {{< pub-link "slide" "https://www.satprogram.net/list.html" >}} {{< pub-link "website" "https://www.satprogram.net/" >}}
 - **74 第9回スポアナ感想戦 (Gota, K, upura)**, CONCAST, Dec 16th, 2020. {{< pub-link "slide" "https://sports-con.xyz/concast-74/" >}} {{< pub-link "website" "https://sports-con.xyz/concast-74/" >}}
@@ -131,6 +130,13 @@ weight: 20
 - **東大「胴上げの春」復活　４年ぶり合格掲示へ　ウェブ主流でも「記念」**, 東京読売新聞, Nov 21st, 2016.
 - **「通貨の番人」日銀のトリビア**, 日本経済新聞電子版, May 16th, 2015.
 - **東大（４）芽吹く「タフな知性」――打たれ弱い気質変化、就職先、「収入より活躍」（大学解剖）**, 日経産業新聞, Apr 3rd, 2015.
+
+
+## Judging
+
+- **DevFest GDGoC Japan Hackathon 2026 - Demo Day**, Nov 27th, 2026. {{< pub-link "website" "https://df-hack26.gdgs.jp/" >}}
+- **Builders Day - ミニハッカソン**, Agentic AI Summit '26 Fall, Oct 30th, 2026. {{< pub-link "website" "https://cloudonair.withgoogle.com/events/agentic-ai-summit-26-fall" >}}
+- **ARCS IDEATHON (Sports Analyst Meetup #11)**, Aug 7th, 2021. {{< pub-link "website" "https://spoana.connpass.com/event/218035/" >}}
 
 
 ## Event Organization
