@@ -92,6 +92,7 @@ weight: 20
 
 ## Media Coverage
 
+- **DevFest Tokyo 2026 技術セッション編：エージェントを本番で使い続けるための設計と運用**, Zenn, Nov 30th, 2026. {{< pub-link "website" "https://zenn.dev/kentaro36/articles/devfest-tokyo-2026-tech-sessions" >}}
 - **【イベントレポート】関東Kaggler会で見たデータ分析コミュニティの熱量**, Tech Team Journal, Nov 11th, 2026. {{< pub-link "website" "https://ttj.paiza.jp/archives/2026/11/11/17884/" >}}
 - **PoC で止まらず本番へ。汎用的な機能は任せ、自社独自の業務に AI エージェント構築を**, trends, Nov 3rd, 2026. {{< pub-link "website" "https://trends.codecamp.jp/blogs/media/agentic-ai-summit-26-fall-day2-01" >}}
 - **Agentic AI Summit '26 Fall Day 2 基調講演 速報レポート**, Zenn, Oct 31st, 2026. {{< pub-link "website" "https://zenn.dev/densan_techblog/articles/e124c1d23d6b68" >}}
