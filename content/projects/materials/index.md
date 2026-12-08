@@ -11,12 +11,17 @@ weight: 40
 {{< material-grid >}}
 {{< material-card icon="substack" title="Weekly Kaggle News" url="https://weeklykagglenews.substack.com/" desc="Weekly newsletter on Kaggle and data science, written in Japanese since 2019." badges="3,000+ subscribers|Featured by Kaggle official" >}}
 {{< material-card icon="newsletter" title="Everyday Kaggle News" url="https://upura.github.io/everyday-kaggle-news/" desc="Daily updates on Kaggle competitions and discussions." >}}
-{{< material-card icon="web" title="upuractice" url="https://upura.github.io/upuractice/" desc="Hands-on tutorials and practice materials for AI agents and Google Cloud." >}}
 {{< material-card icon="web" title="Awesome Memorization Wiki" url="https://upura.github.io/awesome-memorization-wiki/" desc="Japanese knowledge base on memorization in LLMs." >}}
 {{< material-card icon="blog" title="Hatena Blog" url="https://upura.hatenablog.com/" desc="Personal tech blog on data science, NLP, and machine learning." >}}
 {{< material-card icon="qiita" title="Kaggleに登録したら次にやること ～ これだけやれば十分闘える！Titanicの先へ行く入門 10 Kernel ～" url="https://qiita.com/upura/items/3c10ff6fed4e7c3d70f0" desc="Popular introductory guide to Kaggle on Qiita." >}}
 {{< material-card icon="press" title="University of Tokyo Press" url="http://www.todaishimbun.org/author/shhrshtr/" desc="Articles written as a student journalist." >}}
 {{< material-card icon="press" title="Hack the NIKKEI" url="https://hack.nikkei.com/blog/" desc="Engineering blog of Nikkei, Inc." >}}
+{{< /material-grid >}}
+
+## 🛠️ Hands-on
+
+{{< material-grid >}}
+{{< material-card icon="web" title="upuractice" url="https://upura.github.io/upuractice/" desc="Hands-on tutorials and practice materials for AI agents and Google Cloud." >}}
 {{< /material-grid >}}
 
 ## 📚 Books
