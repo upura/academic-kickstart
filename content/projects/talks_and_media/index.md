@@ -10,7 +10,7 @@ weight: 20
 
 - **エージェントでアルゴリズムを最適化：Antigravity ハンズオン & AlphaEvolve 解説**, Google AI Dojo シーズン3, Dec 6th, 2026. {{< pub-link "website" "https://googleaidojo.connpass.com/event/411924/" >}} {{< pub-link "hands-on" "https://upura.github.io/upuractice/algorithm-optimization-agy/" >}}
 - **Agent Skills について学ぼう**, Google AI Dojo シーズン3, Dec 5th, 2026. {{< pub-link "website" "https://googleaidojo.connpass.com/event/411924/" >}} {{< pub-link "hands-on" "https://upura.github.io/upuractice/agent-skills-intro/" >}}
-- **Supercharging AI Agents: Integrating Google Search, Maps, Gemini Enterprise Agent Retrieval, Custom APIs, and MCP**, Google Developer Group DevFest Tokyo 2026, Nov 29th, 2026. {{< pub-link "website" "https://df26.gdgs.jp/en/tokyo/sessions/supercharging-ai-agents/" >}}
+- **Supercharging AI Agents: Integrating Google Search, Maps, Gemini Enterprise Agent Retrieval, Custom APIs, and MCP**, Google Developer Group DevFest Tokyo 2026, Nov 29th, 2026. {{< pub-link "website" "https://df26.gdgs.jp/en/tokyo/sessions/supercharging-ai-agents/" >}} {{< pub-link "youtube" "https://youtu.be/NT4BLztdiP0?si=PYbFTBU-1YtKJrsK" >}}
 - **【基調講演】エージェント開発の最前線。試すから、本番で動かすへ**, Agentic AI Summit '26 Fall, Oct 30th, 2026. {{< pub-link "website" "https://cloudonair.withgoogle.com/events/agentic-ai-summit-26-fall" >}}
 - **Track 1 - Platform Builders: エージェントの構築から本番運用まで体験**, Build with Gemini Tokyo, Sep 4th, 2026. {{< pub-link "website" "https://cloudonair.withgoogle.com/events/build-with-gemini26q3" >}}
 - **Agent 時代の Kaggle 展望**, 第6回関東 Kaggler 会, Aug 7th, 2026. {{< pub-link "slide" "https://speakerdeck.com/upura/kaggle-in-the-agentic-era" >}} {{< pub-link "website" "https://kanto-kaggler.connpass.com/event/397753/" >}}
